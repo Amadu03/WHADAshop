@@ -1,0 +1,97 @@
+        .offer-card {
+            background: rgb(225, 167, 167);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 30rem;
+        }
+        
+        .offer-header {
+            color: white;
+            padding: 25px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: column;
+             max-width: 30rem;
+        }
+        
+        .offer-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .discount {
+            font-size: 20px;
+            font-weight: 600;
+            color: #f39c12;
+            margin-bottom: 15px;
+        }
+        
+        .offer-details {
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .time-unit {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            padding: 10px;
+            min-width: 60px;
+        }
+        
+        .time-value {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .time-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+        
+        
+        .buy-button {
+            display: inline-block;
+            background: #e67e22;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 15px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .buy-button:hover {
+            background: #d35400;
+        }
+        
+         img {
+            height: 27rem;
+            position: relative;
+            right: 2rem;
+            bottom: -24px;
+            width: 20rem;
+            border-radius: 7px;
+
+            
+        }
